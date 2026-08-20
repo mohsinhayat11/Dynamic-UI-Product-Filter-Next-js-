@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 79.99,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
+    "description": "Premium wireless headphones with immersive sound, comfortable ear cushions, and long-lasting battery life.",
+    "rating": 4.8,
+    "stock": 24
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "price": 129.99,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
+    "description": "Modern smartwatch with health tracking, notifications, fitness monitoring, and a stylish design.",
+    "rating": 4.6,
+    "stock": 18
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "category": "Footwear",
+    "price": 89.99,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+    "description": "Lightweight running shoes designed for comfort, stability, and everyday athletic performance.",
+    "rating": 4.7,
+    "stock": 32
+  },
+  {
+    "id": 4,
+    "name": "Leather Backpack",
+    "category": "Accessories",
+    "price": 59.99,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62",
+    "description": "Elegant and durable leather backpack with spacious compartments for work, study, and travel.",
+    "rating": 4.5,
+    "stock": 15
+  },
+  {
+    "id": 5,
+    "name": "Classic Denim Jacket",
+    "category": "Clothing",
+    "price": 69.99,
+    "image": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0",
+    "description": "Classic denim jacket with a timeless design that works perfectly for casual everyday outfits.",
+    "rating": 4.4,
+    "stock": 21
+  },
+  {
+    "id": 6,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 99.99,
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3",
+    "description": "Responsive mechanical keyboard featuring tactile switches, durable construction, and customizable controls.",
+    "rating": 4.9,
+    "stock": 12
+  }
+]
